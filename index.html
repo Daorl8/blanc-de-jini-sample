@@ -13,7 +13,7 @@
 <meta property="og:title" content="블랑드지니 BLANC DE JINI · 대전 에스테틱 · 헤드스파" />
 <meta property="og:description" content="피부·두피·바디를 아우르는 대전 토탈뷰티" />
 <meta property="og:url" content="https://blanc-de-jini-sample.lgt3232.workers.dev/" />
-<meta property="og:image" content="https://blanc-de-jini-sample.lgt3232.workers.dev/og-bj-v01.jpg" />
+<meta property="og:image" content="https://blanc-de-jini-sample.lgt3232.workers.dev/og-bj-v02.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:locale" content="ko_KR" />
@@ -26,7 +26,7 @@
   "name": "블랑드지니 대전본점",
   "alternateName": "BLANC DE JINI",
   "url": "https://blanc-de-jini-sample.lgt3232.workers.dev/",
-  "image": "https://blanc-de-jini-sample.lgt3232.workers.dev/og-bj-v01.jpg",
+  "image": "https://blanc-de-jini-sample.lgt3232.workers.dev/og-bj-v02.jpg",
   "telephone": "+82-507-1332-8094",
   "address": { "@type": "PostalAddress", "streetAddress": "원도안로207번길 7-10 1층", "addressLocality": "서구", "addressRegion": "대전광역시", "addressCountry": "KR" },
   "openingHoursSpecification": [
@@ -36,11 +36,11 @@
   "sameAs": ["https://www.instagram.com/blanc_de_jini", "https://blog.naver.com/misokj1102", "https://pf.kakao.com/_ZBlMn", "https://smartstore.naver.com/blancdejini"]
 }
 </script>
-<link rel="preload" as="font" type="font/woff2" href="bj-pretendard-v01.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="bj-pretendard-v02.woff2" crossorigin />
 <script>document.documentElement.className+=' js';</script>
 <style>
 @font-face{ font-family:"BJ Display"; font-style:normal; font-weight:400; font-display:swap; src:url("bj-marcellus-v01.woff2") format("woff2"); }
-@font-face{ font-family:"BJ Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("bj-pretendard-v01.woff2") format("woff2"); }
+@font-face{ font-family:"BJ Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("bj-pretendard-v02.woff2") format("woff2"); }
 
 /* 블랑드지니 · "Mauve Atelier" (v0.1) — 로고 모브(#855966) + 로고 바탕 아이보리에서 출발 · 대문자 세리프 워드마크(Marcellus) · 얇은 선 · 넉넉한 여백 · 창업교육만 짙은 플럼 섹션 · 모서리 2px */
 :root{
@@ -107,7 +107,7 @@ section[id]{ scroll-margin-top:112px; }
 .hero .sub span + span::before{ content:"·"; margin:0 .55em; color:var(--mauve); }
 .hero .btns{ margin-top:30px; }
 .hero .ph{ position:relative; }
-.hero .ph img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.hero .ph img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r); }
 .hero .ph::after{ content:""; position:absolute; inset:14px -14px -14px 14px; border:1px solid var(--mauve); border-radius:var(--r); z-index:-1; }
 .hero .ph{ z-index:0; margin-right:14px; }
 
@@ -124,7 +124,7 @@ section[id]{ scroll-margin-top:112px; }
 .head .no, .facts .n, .steps .n, .acad .n{ font-family:var(--sans); font-weight:500; font-size:.86rem; letter-spacing:.12em; font-variant-numeric:tabular-nums lining-nums; }
 /* 01 About */
 .about{ display:grid; gap:40px; align-items:center; }
-.about .ph img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r); }
+.about .ph img{ width:100%; aspect-ratio:720/589; object-fit:cover; border-radius:var(--r); }
 .about .say{ font-size:clamp(1.35rem,3vw,1.8rem); font-weight:600; line-height:1.5; letter-spacing:-.02em; }
 .about .lines{ margin-top:22px; color:var(--body); }
 .facts{ margin-top:28px; border-top:1px solid var(--ink); }
@@ -162,6 +162,7 @@ section[id]{ scroll-margin-top:112px; }
 .steps{ margin-top:28px; display:grid; gap:12px; }
 .steps li{ display:grid; grid-template-columns:44px minmax(0,1fr); gap:10px; padding:16px 18px; border:1px solid var(--line); border-radius:var(--r); background:var(--paper); color:var(--body); }
 .steps .n{ font-family:var(--display); color:var(--mauve); letter-spacing:.08em; font-variant-numeric:lining-nums; }
+.spa .plus{ margin-top:16px; color:var(--body); }
 .spa .price{ margin-top:22px; display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px; }
 .spa .price b{ font-size:1.2rem; font-variant-numeric:tabular-nums; }
 .spa .price span{ color:var(--soft); font-size:.92rem; }
@@ -250,6 +251,7 @@ section[id]{ scroll-margin-top:112px; }
   .about{ grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(40px,5vw,72px); }
   .panel{ grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr); gap:clamp(32px,4vw,56px); }
   .panel > h3, .panel > .pnote{ grid-column:1 / -1; }
+  .panel.noph{ grid-template-columns:minmax(0,1fr); }
   .spa{ grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:clamp(40px,5vw,72px); }
   .spa .ph{ order:2; }
   .visit{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
@@ -285,7 +287,7 @@ section[id]{ scroll-margin-top:112px; }
   <section class="hero" id="top" aria-labelledby="hero-h">
     <div class="wrap">
       <div class="tx reveal">
-        <p class="label">Premium aesthetic · since 2019</p>
+        <p class="label">Premium aesthetic · <span class="nw">since 2019</span></p>
         <h1 id="hero-h">Blanc de Jini</h1>
         <p class="kname">블랑드지니</p>
         <p class="lead">피부·두피·바디를 아우르는 <span class="nw">대전 토탈뷰티</span></p>
@@ -296,7 +298,7 @@ section[id]{ scroll-margin-top:112px; }
         </div>
       </div>
       <figure class="ph reveal">
-        <img src="bj-hero.webp" alt="헤드스파 중 따뜻한 물줄기가 두피에 흐르는 모습" width="880" height="1050" fetchpriority="high" />
+        <img src="bj-desk.webp" alt="블랑드지니 로고가 있는 안내 데스크와 아치형 문이 보이는 매장 내부" width="720" height="711" fetchpriority="high" />
       </figure>
     </div>
   </section>
@@ -309,13 +311,13 @@ section[id]{ scroll-margin-top:112px; }
         <p>누구나 자신만의 속도로 빛나야 할 때가 있습니다. <span class="nw">블랑드지니는</span> 그 순간을 함께 준비합니다.</p>
       </div>
       <div class="about">
-        <figure class="ph reveal"><img loading="lazy" src="bj-desk.webp" alt="블랑드지니 로고가 있는 안내 데스크와 아치형 문이 보이는 매장 내부" width="720" height="711" /></figure>
+        <figure class="ph reveal"><img loading="lazy" src="bj-space.webp" alt="초록 식물과 아치형 거울이 있는 매장 안쪽 공간" width="720" height="589" /></figure>
         <div class="reveal">
           <p class="say">피부도, 두피도, <span class="nw">바디까지</span></p>
           <p class="lines">일상에 지친 피부,<br>스트레스로 예민해진 두피,<br>가끔은 가벼워지고 싶은 몸.<br>당신의 고민 하나하나에<br>섬세한 손길로 진심을담아 정성을 다하겠습니다</p>
           <ul class="facts">
-            <li><span class="n">01</span><span>당신만을 위한 1:1 맞춤 관리 프로그램</span></li>
-            <li><span class="n">02</span><span>프라이빗한 1인실 운영으로 편안하고 조용하게</span></li>
+            <li><span class="n">01</span><span>당신만을 위한 1:1 맞춤 <span class="nw">관리 프로그램</span></span></li>
+            <li><span class="n">02</span><span>프라이빗한 1인실 운영으로 <span class="nw">편안하고 조용하게</span></span></li>
             <li><span class="n">03</span><span>결혼을 앞둔 예비 신부님들을 위한 예신관리까지</span></li>
           </ul>
         </div>
@@ -324,7 +326,7 @@ section[id]{ scroll-margin-top:112px; }
         <p class="q">블랑드지니의 가장 큰 특징은 피부와 두피 모두에 적용되는 ‘기준 있는 관리’입니다.</p>
         <p>유행이나 트렌드에 치우치기보다 고객의 현재 상태를 정확히 진단하고 그에 맞는 관리 흐름을 설계하는 것을 가장 중요하게 생각합니다.</p>
         <p>또한 프리미엄 라인의 제품을 직접 사용해 보고 엄선해 관리 프로그램에 적용하고 있으며 저만의 레시피를 바탕으로 맞춤형 프로그램을 구성하고 있습니다.</p>
-        <p class="by">대표원장 지니 · 블로그 인터뷰에서</p>
+        <p class="by">대표원장 지니</p>
       </div>
     </div>
   </section>
@@ -361,9 +363,8 @@ section[id]{ scroll-margin-top:112px; }
             <li><span class="n">노글루펌<small>(블랙틴팅+1만원)</small></span><span class="p">40,000원</span></li>
           </ul>
         </div>
-        <div class="panel" role="tabpanel" id="p-body" aria-labelledby="t-body">
+        <div class="panel noph" role="tabpanel" id="p-body" aria-labelledby="t-body">
           <h3>Body <small>바디 관리</small></h3>
-          <figure class="ph"><img loading="lazy" src="bj-space.webp" alt="초록 식물과 아치형 거울이 있는 매장 안쪽 공간" width="720" height="589" /></figure>
           <ul class="plist">
             <li><span class="n">등순환테라피<small>60m</small></span><span class="p">120,000원</span></li>
             <li><span class="n">라인핏-상체<small>80m</small></span><span class="p">165,000원</span></li>
@@ -394,7 +395,7 @@ section[id]{ scroll-margin-top:112px; }
     <div class="wrap">
       <div class="head reveal">
         <p class="no">03 · Head spa</p>
-        <h2 id="spa-h">Premium Head Spa</h2>
+        <h2 id="spa-h">Premium <span class="nw">Head Spa</span></h2>
       </div>
       <div class="spa">
         <figure class="ph reveal"><img loading="lazy" src="bj-bubble.webp" alt="헤드스파 의자에서 거품 샴푸로 두피를 씻어 내는 모습" width="720" height="845" /></figure>
@@ -404,8 +405,8 @@ section[id]{ scroll-margin-top:112px; }
             <li><span class="n">01</span><span>블랑드지니 대전본점의 헤드스파는 총 9단계로 <span class="nw">구성되어 있어요.</span></span></li>
             <li><span class="n">02</span><span>처음에는 두피 스케일링으로 시작해서 두피를 깨끗하게 하고, 그다음에는 스파 샴푸로 시원하게 세정이 들어가요.</span></li>
             <li><span class="n">03</span><span>그 후 앰플 관리와 두피 토닉 마사지로 마무리하는데, 이 토닉 마사지 단계를 좋아하시는 분들이 <span class="nw">굉장히 많아요!</span></span></li>
-            <li><span class="n">04</span><span>블랑드지니의 매력 중 하나는 프라이빗한 공간에서 1:1로 관리를 받을 수 있다는 점이에요.</span></li>
           </ol>
+          <p class="plus">블랑드지니의 매력 중 하나는 프라이빗한 공간에서 1:1로 관리를 받을 수 <span class="nw">있다는 점이에요.</span></p>
           <p class="price"><b>힐링헤드스파 · 99,000~165,000원</b><span>네이버 플레이스 가격표</span></p>
           <div class="btns">
             <a class="btn main" href="https://pf.kakao.com/_ZBlMn" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-talk"/></svg>헤드스파 예약 상담</a>
@@ -421,7 +422,6 @@ section[id]{ scroll-margin-top:112px; }
       <div class="head reveal">
         <p class="no">04 · Wedding</p>
         <h2 id="wed-h">Wedding care</h2>
-        <p>결혼을 앞둔 예비 신부님들을 위한 예신관리까지</p>
       </div>
       <ul class="plans reveal">
         <li><span class="wk">4<small>주</small></span><span class="nm">스페셜웨딩케어4주</span><span class="p">850,000원</span></li>
@@ -445,7 +445,7 @@ section[id]{ scroll-margin-top:112px; }
       </ul>
       <div class="reveal">
         <p class="motto">“관리하는 원장, 성장하는 원장”</p>
-        <p class="fee">창업수강(피부/헤드스파/스킨플래닝) · 수강료는 상담 후 안내</p>
+        <p class="fee">창업수강(피부/헤드스파/스킨플래닝) · <span class="nw">수강료 변동</span></p>
         <div class="btns">
           <a class="btn main" href="https://pf.kakao.com/_ZBlMn" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-talk"/></svg>수강 상담</a>
           <a class="btn" href="https://blog.naver.com/misokj1102" target="_blank" rel="noopener">블로그에서 보기</a>
@@ -476,7 +476,7 @@ section[id]{ scroll-margin-top:112px; }
           <dl class="info">
             <div class="row"><dt>Address</dt><dd>대전 서구 원도안로207번길 <span class="nw">7-10 1층</span><small>도안대흥교회 뒷쪽에 위치해있습니다</small></dd></div>
             <div class="row"><dt>Parking</dt><dd>주차는 바로 건물옆 주차공간 이용이 가능합니다.</dd></div>
-            <div class="row"><dt>Hours</dt><dd><span class="hours"><span>월–금</span><span class="nw">10:00 - 21:00</span><span>토</span><span class="nw">10:00 - 18:00</span><span>일</span><span>정기휴무 (매주 일요일)</span></span></dd></div>
+            <div class="row"><dt>Hours</dt><dd><span class="hours"><span>월–금</span><span class="nw">10:00 - 21:00</span><span>토</span><span class="nw">10:00 - 18:00</span><span>일</span><span>정기휴무 <span class="nw">(매주 일요일)</span></span></span></dd></div>
             <div class="row"><dt>Call</dt><dd><a href="tel:050713328094">0507-1332-8094</a></dd></div>
           </dl>
           <div class="btns">
